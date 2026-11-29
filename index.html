@@ -23,9 +23,8 @@ h3{font:800 16px Unbounded,sans-serif;margin:14px 0 8px}.row{display:flex;align-
 button:focus-visible,input:focus-visible{outline:2px solid var(--mt);outline-offset:2px}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body>
 <script>
-/* ====== ВСТАВЬ СВОИ ДВА ЗНАЧЕНИЯ ИЗ SUPABASE (Project Settings → API) ====== */
-const CFG={url:'ВСТАВЬ_PROJECT_URL',key:'ВСТАВЬ_ANON_PUBLIC_KEY'};
-/* ключ service_role сюда вставлять НЕЛЬЗЯ */
+/* ====== ВСТАВЬ СВОИ ДВА ЗНАЧЕНИЯ ИЗ SUPABASE (Project Settings → API) ====
+/* ключ service_role сюда вставлять НЕЛЬЗЯnvdgnrayvkbsbatnvbsz. */const CFG={url:'https://supabase.co',key:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im52ZGducmF5dmtic2Jh
 </script>
 <div id="app"><header><span class="logo">НЯБА ТИКТОК</span><input id="q" type="search" placeholder="Поиск видео и авторов" aria-label="Поиск"></header><div class="chips"><button data-a="tab" data-t="all" class="on">Для тебя</button><button data-a="tab" data-t="sub">Подписки</button></div><div id="fd"></div><nav><button data-a="home" class="on" aria-label="Лента">🏠<small>Лента</small></button><button data-a="up" class="plus" aria-label="Загрузить видео">➕</button><button data-a="me" aria-label="Профиль">🙂<small>Профиль</small></button></nav><div id="sh" hidden></div><div id="toast"></div></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
